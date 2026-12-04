@@ -1,3 +1,9 @@
+# v1.0.1.18
+
+## Non-breaking
+
+- Relaxed the `crypton` upper bound to allow the 2.1 release series.
+
 # v1.0.1.17
 
 ## Fixes
