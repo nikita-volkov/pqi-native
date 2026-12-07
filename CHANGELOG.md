@@ -1,3 +1,9 @@
+# v1.0.1.19
+
+## Non-breaking
+
+- Widened the `crypton` dependency range from `>=2.0.1 && <2.2` to `>=2.0 && <2.4`, allowing releases from the 2.0, 2.1, 2.2 and 2.3 series.
+
 # v1.0.1.18
 
 ## Non-breaking
